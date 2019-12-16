@@ -417,7 +417,7 @@ For hooking up several GPU rigs in the GPU cluster to a single CPU node, you wil
         libssl-dev libleveldb-dev libjsoncpp-dev libsnappy-dev cmake libmicrohttpd-dev \
         libjsonrpccpp-dev build-essential pkg-config libevent-dev libminiupnpc-dev \
         libprotobuf-dev protobuf-compiler libcurl4-openssl-dev libboost-program-options-dev \
-        libssl-dev
+        libssl-dev libboost-python-dev python3-dev python3-setuptools python3-pip
         ```
 
     - **(Option 1)** Build Zilliqa for CPU mining:
@@ -468,6 +468,7 @@ For hooking up several GPU rigs in the GPU cluster to a single CPU node, you wil
     sudo apt install python-pip
     export LC_ALL=C
     pip install request requests clint futures
+    pip3 install requests clint futures
     ```
 
 16. Launch the Zilliqa client:
